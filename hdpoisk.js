@@ -15,9 +15,9 @@
 
     // Skaz Accounts Rotation
     var SKAZ_ACCOUNTS = [
-        { email: 'centt04@gmail.com', uid: 'fxz' },
-        { email: 'afenkinsergej@gmail.com', uid: '1102' },
-        { email: 'corkinigor@gmail.com', uid: '1101' },
+        { email: 'van--ko@yandex.ru', uid: 'fxz' },
+        { email: 'tvselect@etlgr.com', uid: '1102' },
+        { email: 'armadaunion@yandex.ru', uid: '1101' },
     ];
     var current_skaz_account_index = 0;
 
